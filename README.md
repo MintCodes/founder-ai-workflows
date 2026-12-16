@@ -11,12 +11,23 @@ Free agent skills I actually use to run my startup. No fluff, no
 | [lookalike-check](skills/lookalike-check/SKILL.md) | Finds phishing lookalike domains impersonating your brand |
 | [ui-design-review](skills/ui-design-review/SKILL.md) | Design review against reference sites, section by section |
 
-## How to use
+## Install
 
-Each skill is a plain `SKILL.md` — drop it into Claude Code
-(`~/.claude/skills/<name>/SKILL.md`), Cursor rules, or paste it into
-any AI chat as instructions. Works with Claude, GPT, DeepSeek, local
-models — it's just structured instructions, no lock-in.
+Each skill is a folder with a plain `SKILL.md` in Agent Skills format
+(frontmatter trigger description, workflow, output template, worked
+example, guardrails, checklist). No API keys, no scripts, nothing
+runs automatically.
+
+```bash
+git clone https://github.com/MintCodes/founder-ai-workflows
+cp -r founder-ai-workflows/skills/* ~/.claude/skills/   # Claude Code, all projects
+# or per project: cp -r founder-ai-workflows/skills/* .claude/skills/
+```
+
+Or paste any `SKILL.md` into Cursor rules or any AI chat (Claude,
+GPT, DeepSeek, local models) as instructions — it's structured
+text, no lock-in. A human approves anything customer-facing before
+it is used.
 
 ## Why free?
 
